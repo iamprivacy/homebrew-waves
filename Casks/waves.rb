@@ -1,7 +1,7 @@
 cask "waves" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.2.12"
+  version "0.2.13"
 
   # Two macOS flavors from v0.1.16 on (issue #14: the bundled Qt's newer
   # releases require macOS 15): machines on Sequoia and newer get the regular
@@ -11,15 +11,15 @@ cask "waves" do
   # openers at this exact two-space indent and the "arm:   " / "intel: "
   # spacing, its seds are anchored to them.
   on_sequoia :or_newer do
-    sha256 arm:   "854e812783fe329b00ffd0569b92a87891e2294bcf0a0c7789c542a00403c201",
-           intel: "fa9d99b8dd0f716cd1f1ae3c93f144ec702a783252f343cfadb53db7f69ec391"
+    sha256 arm:   "75d1e7a649e53e90680861ecbc7d17bff730141525a8e910fb31854bbf3f42ee",
+           intel: "0e20163c6f71daf2922a6f3782398f348650d7738d5c4f7ec79e6c2c18cf90b2"
 
     url "https://github.com/iamprivacy/Waves/releases/download/v#{version}/waves_macos-#{arch}.zip"
   end
   on_sonoma :or_older do
     # Placeholder until the first dual release publishes the legacy assets.
-    sha256 arm:   "651d382470e535d51f9be7d79795549b89b608ee0085617140bac9c3258af21f",
-           intel: "b3d7114936b4b8804a3c7ed0bbea2f070dea9a90cb23a42ebe7315a1d05029a3"
+    sha256 arm:   "640da3400b6ded047f3004a12a2dcd86f96fd9bf94c599fe8545c9549d87090f",
+           intel: "a546a8dd5cb758c98ef26c65557b404cd6400f9d320f4b8b723df631f145f100"
 
     url "https://github.com/iamprivacy/Waves/releases/download/v#{version}/waves_macos-#{arch}_legacy.zip"
   end
